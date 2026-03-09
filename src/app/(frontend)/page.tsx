@@ -57,3 +57,49 @@ export default async function HomePage() {
     </div>
   )
 }
+
+
+// import { headers as getHeaders } from 'next/headers.js'
+// import { getPayload } from 'payload'
+// import config from '@/payload.config'
+
+
+// export default async function HomePage() {
+//   const headers = await getHeaders()
+//   const payloadConfig = await config
+//   const payload = await getPayload({ config: payloadConfig })
+
+//   const { user } = await payload.auth({ headers })
+
+//   // FETCH POSTS FROM PAYLOAD
+//   const posts = await payload.find({
+//     collection: 'posts', 
+//   })
+
+//   const fileURL = `vscode://file/${fileURLToPath(import.meta.url)}`
+
+//   return (
+//     <div className="home">
+//       <div className="content">
+//         <h1>Posts From Payload</h1>
+
+//         {posts.docs.map((post: any) => (
+//           <div key={post.id}>
+//             <h2>{post.title}</h2>
+
+//             {post.image && (
+//               <img
+//                 src={post.image.url}
+//                 width="300"
+//                 alt={post.title}
+//               />
+//             )}
+
+//             <p>{post.description}</p>
+//           </div>
+//         ))}
+//       </div>
+//     </div>
+//   )
+// }
+
